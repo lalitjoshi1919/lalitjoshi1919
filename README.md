@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Lalit Joshi
 
-<!--
-**lalitjoshi1919/lalitjoshi1919** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student in Electronics and Communication Engineering at UIET Kurukshetra. Exploring React, JavaScript, and backend development.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[CRM Ticket Management](https://github.com/lalitjoshi1919/crm_frontend) — React frontend for a CRM ticket management system.
+
+[EchoTalk](https://github.com/lalitjoshi1919/EchoTalk) — A chat application with a React frontend and backend.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/lalit-joshi1919/)
